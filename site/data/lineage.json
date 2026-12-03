@@ -1,5 +1,5 @@
 {
-  "build_id": "2026-12-02T05:18:26.717343+00:00",
+  "build_id": "2026-12-03T09:43:57.679825+00:00",
   "sources": [
     {
       "name": "NOAA ONI",
@@ -22,7 +22,7 @@
       "status": "success",
       "date_range_start": null,
       "date_range_end": null,
-      "row_count": 910,
+      "row_count": 911,
       "feeds_sections": [
         "soi_series"
       ]
@@ -190,21 +190,21 @@
   "artifacts": [
     {
       "path": "site/data/enso.json",
-      "size_bytes": 863422,
+      "size_bytes": 863491,
       "format": "json",
       "key_count": 36,
       "row_count": null
     },
     {
       "path": "site/data/enso-history.json",
-      "size_bytes": 428971,
+      "size_bytes": 429008,
       "format": "json",
       "key_count": 5,
       "row_count": null
     },
     {
       "path": "site/data/sst_map.json",
-      "size_bytes": 134322,
+      "size_bytes": 134264,
       "format": "json",
       "key_count": null,
       "row_count": null
