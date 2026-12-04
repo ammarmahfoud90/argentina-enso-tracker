@@ -1,5 +1,5 @@
 {
-  "build_id": "2026-12-03T09:43:57.679825+00:00",
+  "build_id": "2026-12-04T16:36:17.601632+00:00",
   "sources": [
     {
       "name": "NOAA ONI",
@@ -7,8 +7,8 @@
       "access_method": "live_fetch",
       "status": "success",
       "date_range_start": "1950-01-15",
-      "date_range_end": "2026-09-15",
-      "row_count": 921,
+      "date_range_end": "2026-10-15",
+      "row_count": 922,
       "feeds_sections": [
         "current",
         "oni_series",
@@ -121,7 +121,7 @@
         "consecutive_months": 5
       },
       "status": "success",
-      "row_count_in": 921,
+      "row_count_in": 922,
       "row_count_out": 43,
       "note": null
     },
@@ -190,21 +190,21 @@
   "artifacts": [
     {
       "path": "site/data/enso.json",
-      "size_bytes": 863491,
+      "size_bytes": 863679,
       "format": "json",
       "key_count": 36,
       "row_count": null
     },
     {
       "path": "site/data/enso-history.json",
-      "size_bytes": 429008,
+      "size_bytes": 429145,
       "format": "json",
       "key_count": 5,
       "row_count": null
     },
     {
       "path": "site/data/sst_map.json",
-      "size_bytes": 134264,
+      "size_bytes": 134197,
       "format": "json",
       "key_count": null,
       "row_count": null
