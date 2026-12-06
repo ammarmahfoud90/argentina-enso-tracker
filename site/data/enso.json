@@ -5722,7 +5722,7 @@
   ],
   "scientific_methodology": {
     "version": "3.0.0",
-    "computed_at": "2026-12-05T16:50:51.135695+00:00",
+    "computed_at": "2026-12-06T16:48:24.499292+00:00",
     "calibration_period": [
       1981,
       2025
@@ -5753,7 +5753,7 @@
     "observations_end": "2026-10-15",
     "latest_complete_month": "2026-10",
     "last_month_end": "2026-10-31",
-    "observation_age_days": 35,
+    "observation_age_days": 36,
     "climatology_start_year": 1981,
     "climatology_end_year": 2025,
     "global_latitude_coverage": [
@@ -18494,7 +18494,7 @@
     "version": "3.0.0",
     "start_year": 1981,
     "end_year": 2026,
-    "computed_at": "2026-12-05T16:45:27.467892+00:00",
+    "computed_at": "2026-12-06T16:45:55.972234+00:00",
     "legacy_end_year": 2026,
     "analysis_version": "3.0.0",
     "method": "Recomputed from dated climate observations and current canonical ONI; BY FDR"
@@ -40603,7 +40603,145 @@
       }
     ]
   },
-  "subsurface": null,
+  "subsurface": {
+    "longitudes": [
+      165.0,
+      180.0,
+      190.0,
+      205.0,
+      220.0,
+      235.0,
+      250.0,
+      265.0
+    ],
+    "lon_labels": [
+      "165°E",
+      "180°",
+      "170°W",
+      "155°W",
+      "140°W",
+      "125°W",
+      "110°W",
+      "95°W"
+    ],
+    "depths": [
+      1.0,
+      25.0,
+      50.0,
+      80.0,
+      100.0,
+      125.0,
+      150.0,
+      200.0,
+      250.0,
+      300.0
+    ],
+    "temperatures": [
+      [
+        29.97,
+        30.0,
+        29.96,
+        30.26,
+        30.3,
+        29.5,
+        28.71,
+        28.23
+      ],
+      [
+        29.73,
+        29.84,
+        29.78,
+        30.18,
+        30.21,
+        29.48,
+        28.66,
+        28.12
+      ],
+      [
+        28.81,
+        29.76,
+        29.67,
+        30.16,
+        30.23,
+        29.48,
+        28.52,
+        27.73
+      ],
+      [
+        27.1,
+        29.07,
+        29.52,
+        30.12,
+        30.13,
+        29.35,
+        27.99,
+        27.3
+      ],
+      [
+        25.37,
+        28.93,
+        27.99,
+        30.02,
+        29.93,
+        29.12,
+        27.32,
+        25.81
+      ],
+      [
+        22.35,
+        21.53,
+        null,
+        27.74,
+        28.05,
+        27.34,
+        24.98,
+        21.33
+      ],
+      [
+        19.54,
+        18.95,
+        null,
+        20.96,
+        21.19,
+        21.16,
+        19.37,
+        17.39
+      ],
+      [
+        15.6,
+        15.25,
+        15.23,
+        14.69,
+        14.8,
+        14.67,
+        14.69,
+        null
+      ],
+      [
+        13.53,
+        13.06,
+        13.06,
+        12.88,
+        13.06,
+        13.21,
+        13.36,
+        14.08
+      ],
+      [
+        12.32,
+        11.91,
+        12.1,
+        12.15,
+        12.42,
+        12.65,
+        12.75,
+        13.15
+      ]
+    ],
+    "period_start": "2026-09-16",
+    "period_end": "2026-11-16",
+    "source": "TAO/TRITON ERDDAP (pmelTaoMonT)"
+  },
   "iri_forecast": {
     "probabilities": [
       {
@@ -40769,6 +40907,6 @@
       "source": "CPC"
     }
   },
-  "last_updated": "2026-12-05T16:50:51Z",
+  "last_updated": "2026-12-06T16:48:24Z",
   "disclaimer": "Índice automático — no constituye declaración oficial de NOAA. Análisis exploratorio de cajas rectangulares CHIRPS v3.0 (período disponible en precipitation_metadata); Patagonia solo hasta 50°S. el comportamiento puede diferir significativamente entre provincias dentro de una misma región."
 }
