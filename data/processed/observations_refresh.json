@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "checked_at": "2026-12-07T22:13:52.139343+00:00",
+  "checked_at": "2026-12-15T05:48:16.185977+00:00",
   "check_frequency": "weekly",
   "calibration_period": [
     1981,
@@ -12,7 +12,7 @@
       "source": "CHIRPS v3.0",
       "url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/global/cogs/",
       "units": "mm/month",
-      "status": "retained_after_error",
+      "status": "unchanged",
       "observations_start": "1981-01-15",
       "observations_end": "2026-10-15",
       "months_before": 550,
@@ -20,22 +20,22 @@
       "months_added": 0,
       "dataset_id": "CHIRPS-v3.0-final-monthly",
       "product_status": "final",
-      "error": "HTTPSConnectionPool(host='data.chc.ucsb.edu', port=443): Max retries exceeded with url: /products/CHIRPS/v3.0/monthly/global/cogs/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.chc.ucsb.edu', port=443) at 0x79d6ad8be710>, 'Connection to data.chc.ucsb.edu timed out. (connect timeout=10)'",
+      "source_latest_month": "2026-10",
       "sha256": "580ee6a5d86e73c9fbe2eebbbf4ec58a9287db5c5b74fc9f0d35b214822c238b"
     },
     "temperature": {
       "source": "NOAA CPC Global Temperature",
       "url": "https://downloads.psl.noaa.gov/Datasets/cpc_global_temp/",
       "units": "degC",
-      "status": "updated",
+      "status": "unchanged",
       "observations_start": "1981-01-31",
       "observations_end": "2026-11-30",
-      "months_before": 550,
+      "months_before": 551,
       "months_after": 551,
-      "months_added": 1,
+      "months_added": 0,
       "source_latest_month": "2026-11",
       "sha256": "2fdf0387f246ed00ce280b44f6459e9b2dcc36aa3de1da28e799aec5a0599bc6"
     }
   },
-  "status": "partial"
+  "status": "success"
 }
