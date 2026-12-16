@@ -1,13 +1,13 @@
 {
-  "build_id": "2026-12-16T03:24:02.083373+00:00",
-  "status": "partial",
-  "duration_seconds": 343.72,
-  "last_updated": "2026-12-16T03:29:45.801623+00:00",
+  "build_id": "2026-12-16T18:36:11.173238+00:00",
+  "status": "success",
+  "duration_seconds": 8.78,
+  "last_updated": "2026-12-16T18:36:19.954676+00:00",
   "sources": [
     {
       "name": "ENSO indices",
       "status": "success",
-      "latency_ms": 657.9,
+      "latency_ms": 1259.3,
       "freshness_days": 62,
       "cached_from": null,
       "as_of": null,
@@ -16,7 +16,7 @@
     {
       "name": "correlations.parquet",
       "status": "cached",
-      "latency_ms": 11.7,
+      "latency_ms": 12.4,
       "freshness_days": null,
       "cached_from": null,
       "as_of": null,
@@ -25,7 +25,7 @@
     {
       "name": "precipitation_pairs.parquet",
       "status": "cached",
-      "latency_ms": 2.4,
+      "latency_ms": 2.2,
       "freshness_days": null,
       "cached_from": null,
       "as_of": null,
@@ -34,7 +34,7 @@
     {
       "name": "NOAA operational ENSO reference",
       "status": "success",
-      "latency_ms": 396.1,
+      "latency_ms": 751.6,
       "freshness_days": null,
       "cached_from": null,
       "as_of": null,
@@ -42,8 +42,8 @@
     },
     {
       "name": "TAO/TRITON subsurface",
-      "status": "failed",
-      "latency_ms": 170000.7,
+      "status": "success",
+      "latency_ms": 1091.2,
       "freshness_days": null,
       "cached_from": null,
       "as_of": null,
@@ -52,7 +52,7 @@
     {
       "name": "NOAA SAM/AAO",
       "status": "success",
-      "latency_ms": 228.2,
+      "latency_ms": 379.6,
       "freshness_days": 31,
       "cached_from": null,
       "as_of": null,
@@ -61,7 +61,7 @@
     {
       "name": "IRI ENSO forecast",
       "status": "cached",
-      "latency_ms": 687.7,
+      "latency_ms": 1989.3,
       "freshness_days": null,
       "cached_from": null,
       "as_of": null,
@@ -69,8 +69,8 @@
     },
     {
       "name": "OISST SST map",
-      "status": "failed",
-      "latency_ms": 170000.5,
+      "status": "success",
+      "latency_ms": 1924.6,
       "freshness_days": null,
       "cached_from": null,
       "as_of": null,
@@ -90,12 +90,10 @@
     }
   },
   "output_sizes_kb": {
-    "site/data/enso.json": 841.3,
+    "site/data/enso.json": 843.2,
     "site/data/enso-history.json": 419.1,
     "site/data/sst_map.json": 130.8
   },
-  "warnings": [
-    "Data sources failed: TAO/TRITON subsurface, OISST SST map"
-  ],
+  "warnings": [],
   "errors": []
 }
