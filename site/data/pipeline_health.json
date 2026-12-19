@@ -1,14 +1,14 @@
 {
-  "build_id": "2026-12-18T14:37:46.980811+00:00",
+  "build_id": "2026-12-19T13:46:37.421319+00:00",
   "status": "partial",
-  "duration_seconds": 349.13,
-  "last_updated": "2026-12-18T14:43:36.108274+00:00",
+  "duration_seconds": 349.69,
+  "last_updated": "2026-12-19T13:52:27.108085+00:00",
   "sources": [
     {
       "name": "ENSO indices",
       "status": "success",
-      "latency_ms": 1379.5,
-      "freshness_days": 64,
+      "latency_ms": 1541.6,
+      "freshness_days": 65,
       "cached_from": null,
       "as_of": null,
       "as_of_source": null
@@ -16,7 +16,7 @@
     {
       "name": "correlations.parquet",
       "status": "cached",
-      "latency_ms": 11.6,
+      "latency_ms": 14.7,
       "freshness_days": null,
       "cached_from": null,
       "as_of": null,
@@ -25,7 +25,7 @@
     {
       "name": "precipitation_pairs.parquet",
       "status": "cached",
-      "latency_ms": 2.0,
+      "latency_ms": 2.9,
       "freshness_days": null,
       "cached_from": null,
       "as_of": null,
@@ -34,7 +34,7 @@
     {
       "name": "NOAA operational ENSO reference",
       "status": "success",
-      "latency_ms": 1028.5,
+      "latency_ms": 1054.7,
       "freshness_days": null,
       "cached_from": null,
       "as_of": null,
@@ -43,7 +43,7 @@
     {
       "name": "TAO/TRITON subsurface",
       "status": "failed",
-      "latency_ms": 170000.6,
+      "latency_ms": 170000.8,
       "freshness_days": null,
       "cached_from": null,
       "as_of": null,
@@ -52,8 +52,8 @@
     {
       "name": "NOAA SAM/AAO",
       "status": "success",
-      "latency_ms": 469.5,
-      "freshness_days": 33,
+      "latency_ms": 494.1,
+      "freshness_days": 34,
       "cached_from": null,
       "as_of": null,
       "as_of_source": null
@@ -61,7 +61,7 @@
     {
       "name": "IRI ENSO forecast",
       "status": "cached",
-      "latency_ms": 4430.0,
+      "latency_ms": 4281.7,
       "freshness_days": null,
       "cached_from": null,
       "as_of": null,
