@@ -1,5 +1,5 @@
 {
-  "build_id": "2026-12-20T14:00:20.562192+00:00",
+  "build_id": "2026-12-21T17:29:14.990589+00:00",
   "sources": [
     {
       "name": "NOAA ONI",
@@ -204,7 +204,7 @@
     },
     {
       "path": "site/data/sst_map.json",
-      "size_bytes": 133856,
+      "size_bytes": 133889,
       "format": "json",
       "key_count": null,
       "row_count": null

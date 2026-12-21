@@ -1,14 +1,14 @@
 {
-  "build_id": "2026-12-20T14:00:20.562170+00:00",
+  "build_id": "2026-12-21T17:29:14.990561+00:00",
   "status": "success",
-  "duration_seconds": 136.36,
-  "last_updated": "2026-12-20T14:02:36.919237+00:00",
+  "duration_seconds": 7.36,
+  "last_updated": "2026-12-21T17:29:22.354323+00:00",
   "sources": [
     {
       "name": "ENSO indices",
       "status": "success",
-      "latency_ms": 1151.5,
-      "freshness_days": 66,
+      "latency_ms": 997.5,
+      "freshness_days": 67,
       "cached_from": null,
       "as_of": null,
       "as_of_source": null
@@ -16,7 +16,7 @@
     {
       "name": "correlations.parquet",
       "status": "cached",
-      "latency_ms": 10.3,
+      "latency_ms": 12.0,
       "freshness_days": null,
       "cached_from": null,
       "as_of": null,
@@ -25,7 +25,7 @@
     {
       "name": "precipitation_pairs.parquet",
       "status": "cached",
-      "latency_ms": 1.7,
+      "latency_ms": 2.4,
       "freshness_days": null,
       "cached_from": null,
       "as_of": null,
@@ -34,7 +34,7 @@
     {
       "name": "NOAA operational ENSO reference",
       "status": "success",
-      "latency_ms": 766.5,
+      "latency_ms": 695.8,
       "freshness_days": null,
       "cached_from": null,
       "as_of": null,
@@ -43,7 +43,7 @@
     {
       "name": "TAO/TRITON subsurface",
       "status": "success",
-      "latency_ms": 34787.6,
+      "latency_ms": 1013.0,
       "freshness_days": null,
       "cached_from": null,
       "as_of": null,
@@ -52,8 +52,8 @@
     {
       "name": "NOAA SAM/AAO",
       "status": "success",
-      "latency_ms": 370.1,
-      "freshness_days": 35,
+      "latency_ms": 325.0,
+      "freshness_days": 36,
       "cached_from": null,
       "as_of": null,
       "as_of_source": null
@@ -61,7 +61,7 @@
     {
       "name": "IRI ENSO forecast",
       "status": "cached",
-      "latency_ms": 5814.6,
+      "latency_ms": 786.5,
       "freshness_days": null,
       "cached_from": null,
       "as_of": null,
@@ -70,7 +70,7 @@
     {
       "name": "OISST SST map",
       "status": "success",
-      "latency_ms": 92168.9,
+      "latency_ms": 2201.2,
       "freshness_days": null,
       "cached_from": null,
       "as_of": null,
@@ -92,7 +92,7 @@
   "output_sizes_kb": {
     "site/data/enso.json": 843.2,
     "site/data/enso-history.json": 419.1,
-    "site/data/sst_map.json": 130.7
+    "site/data/sst_map.json": 130.8
   },
   "warnings": [],
   "errors": []
