@@ -5722,7 +5722,7 @@
   ],
   "scientific_methodology": {
     "version": "3.0.0",
-    "computed_at": "2026-12-21T17:29:20.098097+00:00",
+    "computed_at": "2026-12-21T18:21:18.056709+00:00",
     "calibration_period": [
       1981,
       2025
@@ -5840,7 +5840,7 @@
   },
   "observation_refresh": {
     "schema_version": "1.1.0",
-    "checked_at": "2026-12-15T05:48:16.185977+00:00",
+    "checked_at": "2026-12-21T18:19:25.507194+00:00",
     "check_frequency": "weekly",
     "calibration_period": [
       1981,
@@ -5852,7 +5852,7 @@
         "source": "CHIRPS v3.0",
         "url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/global/cogs/",
         "units": "mm/month",
-        "status": "unchanged",
+        "status": "retained_after_error",
         "observations_start": "1981-01-15",
         "observations_end": "2026-10-15",
         "months_before": 550,
@@ -5860,7 +5860,7 @@
         "months_added": 0,
         "dataset_id": "CHIRPS-v3.0-final-monthly",
         "product_status": "final",
-        "source_latest_month": "2026-10",
+        "error": "429 Client Error: Too Many Requests for url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/global/cogs/",
         "sha256": "580ee6a5d86e73c9fbe2eebbbf4ec58a9287db5c5b74fc9f0d35b214822c238b"
       },
       "temperature": {
@@ -5877,7 +5877,7 @@
         "sha256": "2fdf0387f246ed00ce280b44f6459e9b2dcc36aa3de1da28e799aec5a0599bc6"
       }
     },
-    "status": "success"
+    "status": "partial"
   },
   "oni_series": [
     {
@@ -18494,7 +18494,7 @@
     "version": "3.0.0",
     "start_year": 1981,
     "end_year": 2026,
-    "computed_at": "2026-12-21T17:29:16.295800+00:00",
+    "computed_at": "2026-12-21T18:21:13.663105+00:00",
     "legacy_end_year": 2026,
     "analysis_version": "3.0.0",
     "method": "Recomputed from dated climate observations and current canonical ONI; BY FDR"
@@ -40907,6 +40907,6 @@
       "source": "CPC"
     }
   },
-  "last_updated": "2026-12-21T17:29:20Z",
+  "last_updated": "2026-12-21T18:21:18Z",
   "disclaimer": "Índice automático — no constituye declaración oficial de NOAA. Análisis exploratorio de cajas rectangulares CHIRPS v3.0 (período disponible en precipitation_metadata); Patagonia solo hasta 50°S. el comportamiento puede diferir significativamente entre provincias dentro de una misma región."
 }
