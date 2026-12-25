@@ -1,5 +1,5 @@
 {
-  "build_id": "2026-12-24T15:20:14.825579+00:00",
+  "build_id": "2026-12-25T15:26:11.016369+00:00",
   "sources": [
     {
       "name": "NOAA ONI",
@@ -190,7 +190,7 @@
   "artifacts": [
     {
       "path": "site/data/enso.json",
-      "size_bytes": 861615,
+      "size_bytes": 861610,
       "format": "json",
       "key_count": 36,
       "row_count": null
