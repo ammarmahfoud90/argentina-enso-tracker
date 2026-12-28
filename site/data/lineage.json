@@ -1,5 +1,5 @@
 {
-  "build_id": "2026-12-28T18:25:45.283092+00:00",
+  "build_id": "2026-12-28T19:32:58.968869+00:00",
   "sources": [
     {
       "name": "NOAA ONI",
@@ -47,7 +47,7 @@
       "status": "success",
       "date_range_start": null,
       "date_range_end": null,
-      "row_count": 550,
+      "row_count": 551,
       "feeds_sections": [
         "precip_anomaly_12m",
         "seasonal_correlations",
@@ -73,7 +73,7 @@
       "name": "TAO/TRITON",
       "url": null,
       "access_method": "live_fetch",
-      "status": "failed",
+      "status": "success",
       "date_range_start": null,
       "date_range_end": null,
       "row_count": null,
@@ -190,21 +190,21 @@
   "artifacts": [
     {
       "path": "site/data/enso.json",
-      "size_bytes": 861610,
+      "size_bytes": 863969,
       "format": "json",
       "key_count": 36,
       "row_count": null
     },
     {
       "path": "site/data/enso-history.json",
-      "size_bytes": 429182,
+      "size_bytes": 429641,
       "format": "json",
       "key_count": 5,
       "row_count": null
     },
     {
       "path": "site/data/sst_map.json",
-      "size_bytes": 134096,
+      "size_bytes": 134097,
       "format": "json",
       "key_count": null,
       "row_count": null
@@ -246,7 +246,7 @@
         "id": "src:TAO/TRITON",
         "type": "source",
         "label": "TAO/TRITON",
-        "status": "failed"
+        "status": "success"
       },
       {
         "id": "src:NOAA SAM/AAO",
